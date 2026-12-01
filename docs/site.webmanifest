@@ -1,0 +1,21 @@
+{
+  "name": "Revealjs Coeos",
+  "description": "A dark, restrained RevealJS theme for Quarto, with a logo, a footer, and a full title slide.",
+  "lang": "en-GB",
+  "icons": [
+    {
+      "src": "/quarto-revealjs-coeos/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/quarto-revealjs-coeos/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#101216",
+  "background_color": "#101216",
+  "display": "standalone",
+  "start_url": "/quarto-revealjs-coeos/"
+}

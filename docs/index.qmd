@@ -6,21 +6,54 @@ authors:
   - name: "Mickaël CANOUIL, _Ph.D._"
     orcid: "0000-0002-3396-4549"
     url: "https://mickael.canouil.fr"
+page-layout: full
+title-block-style: none
+toc: false
+anchor-sections: false
 ---
 
-A conference deck spends most of its life on a projector in a bright room, where a busy theme is a liability.
+::: {.atelier-landing}
 
-`coeos` is dark and restrained: a full title slide, a logo in the corner, a footer carrying the author and licence, and slide numbers, with nothing else competing for attention.
+::: {.atelier-hero .centred}
 
-[See a deck built by this site](preview.html).
+::: {.atelier-hero-text}
 
-![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
+[Quarto format]{.atelier-eyebrow}
 
-## Starting a presentation
+# RevealJS Coeos
 
-```bash
+[A dark, restrained theme for talks.]{.atelier-lead}
+
+::: {.atelier-actions}
+
+[Get started](#quick-start){.btn .btn-primary .btn-lg}
+[See the examples](examples.qmd){.btn .btn-outline-primary .btn-lg}
+
+:::
+
+::: {.panel-tabset}
+
+## Terminal
+
+To start a new presentation:
+
+```{.bash filename="Terminal"}
 quarto use template {{< var extension.reference >}}
 ```
+
+To add it to a presentation you already have:
+
+```{.bash filename="Terminal"}
+quarto add {{< var extension.reference >}}
+```
+
+This will install the extension under the `_extensions` subdirectory.
+If you are using version control, you will want to check in this directory.
+
+## Quarto Wizard
+
+Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard).
+To start a new presentation:
 
 ::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
 
@@ -30,14 +63,7 @@ quarto use template {{< var extension.reference >}}
 
 :::
 
-## Adding it to a presentation you already have
-
-```bash
-quarto add {{< var extension.reference >}}
-```
-
-This will install the extension under the `_extensions` subdirectory.
-If you are using version control, you will want to check in this directory.
+To add it to a presentation you already have:
 
 ::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
 
@@ -46,6 +72,22 @@ If you are using version control, you will want to check in this directory.
 [VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
 
 :::
+
+:::
+
+:::
+
+:::
+
+:::
+
+A conference deck spends most of its life on a projector in a bright room, where a busy theme is a liability.
+
+`coeos` is dark and restrained: a full title slide, a logo in the corner, a footer carrying the author and licence, and slide numbers, with nothing else competing for attention.
+
+[See a deck built by this site](preview.html).
+
+![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
 
 ## Quick start
 

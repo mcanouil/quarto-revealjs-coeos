@@ -82,10 +82,18 @@ To add it to a presentation you already have:
 
 :::
 
-## See it in each format
+A conference deck spends most of its life on a projector in a bright room, where a busy theme is a liability.
 
-The same four slides, built with the theme and nothing else.
-Each picture is a slide of a deck rendered with `coeos-revealjs`.
+`coeos` is dark and restrained: a full title slide, a logo in the corner, a footer carrying the author and licence, and slide numbers, with nothing else competing for attention.
+
+[See a deck built by this site](preview.html).
+
+![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
+
+## What it looks like
+
+Four slides of a deck built with the theme, and nothing else.
+Each picture is one slide, rendered with `coeos-revealjs`.
 
 ::: {layout-ncol=2}
 
@@ -98,14 +106,6 @@ Each picture is a slide of a deck rendered with `coeos-revealjs`.
 ![A table](assets/gallery/coeos-revealjs-table.png){group="revealjs" fig-alt="A dark slide with a two-column table of measurements and results, with its caption below." width="1280" height="720" loading="lazy"}
 
 :::
-
-A conference deck spends most of its life on a projector in a bright room, where a busy theme is a liability.
-
-`coeos` is dark and restrained: a full title slide, a logo in the corner, a footer carrying the author and licence, and slide numbers, with nothing else competing for attention.
-
-[See a deck built by this site](preview.html).
-
-![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
 
 ## Quick start
 

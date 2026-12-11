@@ -24,3 +24,7 @@
 # directories, so no parent of theirs is excluded; Git will not re-include
 # anything inside a directory that is.
 !/_extensions/**/*.html
+
+# The samples render here; docs/_scripts/capture.sh renders them again.
+/_samples/_output/
+/_samples/_extensions/

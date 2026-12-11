@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -88,6 +89,23 @@ A conference deck spends most of its life on a projector in a bright room, where
 [See a deck built by this site](preview.html).
 
 ![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
+
+## What it looks like
+
+Four slides of a deck built with the theme, and nothing else.
+Each picture is one slide, rendered with `coeos-revealjs`.
+
+::: {layout-ncol=2}
+
+![The title slide](assets/gallery/coeos-revealjs-title.png){group="revealjs" fig-alt="A dark title slide with the title, the subtitle, the author, the institute and the date." width="1280" height="720" loading="lazy"}
+
+![A list and a callout](assets/gallery/coeos-revealjs-content.png){group="revealjs" fig-alt="A dark slide with a two-item list and a note callout styled for the dark background." width="1280" height="720" loading="lazy"}
+
+![A code block](assets/gallery/coeos-revealjs-code.png){group="revealjs" fig-alt="A dark slide with a two-line numbered R code block highlighted in the github-dark palette." width="1280" height="720" loading="lazy"}
+
+![A table](assets/gallery/coeos-revealjs-table.png){group="revealjs" fig-alt="A dark slide with a two-column table of measurements and results, with its caption below." width="1280" height="720" loading="lazy"}
+
+:::
 
 ## Quick start
 

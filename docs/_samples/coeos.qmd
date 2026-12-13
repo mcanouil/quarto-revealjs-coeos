@@ -23,8 +23,15 @@ The theme styles callouts to match the dark background.
 ## A slide with code {#code}
 
 ```r
+library(ggplot2)
+
 model <- lm(dist ~ speed, data = cars)
 summary(model)
+
+ggplot(cars) +
+  aes(x = .data[["speed"]], y = .data[["dist"]]) +
+  geom_point() +
+  geom_smooth(method = "lm", formula = y ~ x)
 ```
 
 ## A slide with a table {#table}

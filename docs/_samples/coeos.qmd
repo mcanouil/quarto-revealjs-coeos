@@ -1,0 +1,44 @@
+---
+title: "The coeos theme"
+subtitle: "A dark, restrained theme for talks"
+institute: "An institute"
+format:
+  coeos-revealjs:
+    output-file: coeos.html
+---
+
+## A slide with a list and a callout {#content}
+
+- A list item.
+- Another one, with `inline code`.
+
+::: {.callout-note}
+
+## A callout
+
+The theme styles callouts to match the dark background.
+
+:::
+
+## A slide with code {#code}
+
+```r
+library(ggplot2)
+
+model <- lm(dist ~ speed, data = cars)
+summary(model)
+
+ggplot(cars) +
+  aes(x = .data[["speed"]], y = .data[["dist"]]) +
+  geom_point() +
+  geom_smooth(method = "lm", formula = y ~ x)
+```
+
+## A slide with a table {#table}
+
+| Measurement | Result |
+| --- | --- |
+| Absorbance | 0.42 |
+| Retention time | 3.1 min |
+
+: A table styled by the theme. {tbl-colwidths="[60,40]"}

@@ -1,0 +1,32 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-coeos"
+inputs:
+  - _samples
+  - ../_extensions/coeos
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: coeos-revealjs-title
+    source: _output/coeos.html
+    kind: revealjs
+    target: "#/title-slide"
+    viewport: {width: 1280, height: 720}
+  - name: coeos-revealjs-content
+    source: _output/coeos.html
+    kind: revealjs
+    target: "#/content"
+    viewport: {width: 1280, height: 720}
+  - name: coeos-revealjs-code
+    source: _output/coeos.html
+    kind: revealjs
+    target: "#/code"
+    viewport: {width: 1280, height: 720}
+  - name: coeos-revealjs-table
+    source: _output/coeos.html
+    kind: revealjs
+    target: "#/table"
+    viewport: {width: 1280, height: 720}

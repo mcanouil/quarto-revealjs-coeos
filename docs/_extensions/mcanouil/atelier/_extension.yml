@@ -1,6 +1,6 @@
 title: Atelier
 author: Mickaël Canouil
-version: 0.17.0
+version: 0.17.1
 quarto-required: ">=1.12.1"
 contributes:
   project:

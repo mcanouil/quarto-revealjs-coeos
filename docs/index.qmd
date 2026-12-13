@@ -88,7 +88,7 @@ A conference deck spends most of its life on a projector in a bright room, where
 
 [See a deck built by this site](preview.html).
 
-![](preview.html){.embed-art loading="lazy" title="A deck in the coeos theme" style="--atelier-embed-art-ratio: 1.78;"}
+![](preview.html){.embed-art .nolightbox loading="lazy" title="A deck in the coeos theme" fig-alt="The preview deck in the coeos theme, open on its dark grey title slide." style="--atelier-embed-art-ratio: 1.78;"}
 
 ## What it looks like
 
@@ -97,13 +97,13 @@ Each picture is one slide, rendered with `coeos-revealjs`.
 
 ::: {layout-ncol=2}
 
-![The title slide](assets/gallery/coeos-revealjs-title.png){group="revealjs" fig-alt="A dark title slide with the title, the subtitle, the author, the institute and the date." width="1280" height="720" loading="lazy"}
+![The title slide](assets/gallery/coeos-revealjs-title.png){group="revealjs" fig-alt="A dark grey title slide: the large title 'The coeos theme', a grey italic subtitle, a white rule, then the author, the institute and the date, with the website and licence links in the footer." width="1280" height="720" loading="lazy"}
 
-![A list and a callout](assets/gallery/coeos-revealjs-content.png){group="revealjs" fig-alt="A dark slide with a two-item list and a note callout styled for the dark background." width="1280" height="720" loading="lazy"}
+![A list and a callout](assets/gallery/coeos-revealjs-content.png){group="revealjs" fig-alt="A dark grey slide with the coeos logo top right: a two-item bullet list with inline code, then a note callout with a dark blue header and an information icon." width="1280" height="720" loading="lazy"}
 
-![A code block](assets/gallery/coeos-revealjs-code.png){group="revealjs" fig-alt="A dark slide with a two-line numbered R code block highlighted in the github-dark palette." width="1280" height="720" loading="lazy"}
+![A code block](assets/gallery/coeos-revealjs-code.png){group="revealjs" fig-alt="A dark grey slide with a nine-line numbered R code block that fits a linear model to the cars data and plots it with ggplot2, highlighted in purple, pink and blue." width="1280" height="720" loading="lazy"}
 
-![A table](assets/gallery/coeos-revealjs-table.png){group="revealjs" fig-alt="A dark slide with a two-column table of measurements and results, with its caption below." width="1280" height="720" loading="lazy"}
+![A table](assets/gallery/coeos-revealjs-table.png){group="revealjs" fig-alt="A dark grey slide with a centred two-column table of measurements and results, its caption above, and thin rules between the rows." width="1280" height="720" loading="lazy"}
 
 :::
 

@@ -1,6 +1,6 @@
 title: Coeos Presentation Template
 author: Mickaël CANOUIL
-version: 1.11.5
+version: 1.11.6
 quarto-required: ">=1.11.9"
 contributes:
   formats:

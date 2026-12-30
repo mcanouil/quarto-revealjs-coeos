@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.11.6 (2026-12-30)
+
 - fix: Step every tabset of a slide with the fragments, in the order of the slide with the other fragments, and open the tab named by `data-tab-active`. (#126)
 
 ## 1.11.5 (2026-11-17)

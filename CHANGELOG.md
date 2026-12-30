@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Step every tabset of a slide with the fragments, in the order of the slide with the other fragments, and open the tab named by `data-tab-active`.
+
 ## 1.11.5 (2026-11-17)
 
 - build: Require Quarto 1.11.9 or later.
